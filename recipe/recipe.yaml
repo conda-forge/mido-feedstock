@@ -31,8 +31,7 @@ requirements:
   run:
     - python >=${{ python_min }},<4.dev0
     - packaging
-    - python-rtmidi
-
+    
 tests:
   - python:
       imports:
@@ -43,7 +42,8 @@ tests:
         - "*"
   - script:
       - mido-play --help
-      - mido-ports --help
+      # - mido-ports --help 
+      # Would require python-rmid that isn't available, see 35608#pullrequestreview-6039358829
       - mido-serve --help
       - mido-connect --help
 
