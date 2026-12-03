@@ -46,6 +46,15 @@ tests:
       # Would require python-rmid that isn't available, see 35608#pullrequestreview-6039358829
       - mido-serve --help
       - mido-connect --help
+  - files:
+      source:
+        - tests/
+    requirements:
+      run:
+        - python ${{ python_min }}.*
+        - pytest
+    script:
+      - pytest tests -v
 
 about:
   summary: MIDI Objects for Python
